@@ -1,0 +1,82 @@
+<!DOCTYPE html><html class="custom-scrollbars no-reduce-motion" data-color-scheme="auto" data-contrast="auto" data-system-theme="true" data-theme-color="indigo" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+<link href="https://files.mastodon.social" rel="dns-prefetch">
+<link href="/packs/assets/favicon-16x16-74JBPGmr.png" rel="icon" sizes="16x16" type="image/png">
+<link href="/packs/assets/favicon-32x32-CiQz7Niw.png" rel="icon" sizes="32x32" type="image/png">
+<link href="/packs/assets/favicon-48x48-DMnduFKh.png" rel="icon" sizes="48x48" type="image/png">
+<link href="/packs/assets/apple-touch-icon-57x57-BsPGHSez.png" rel="apple-touch-icon" sizes="57x57">
+<link href="/packs/assets/apple-touch-icon-60x60-CQE7yLDO.png" rel="apple-touch-icon" sizes="60x60">
+<link href="/packs/assets/android-chrome-72x72-9LRpA3QN.png" rel="apple-touch-icon" sizes="72x72">
+<link href="/packs/assets/apple-touch-icon-76x76-BPRp9FS0.png" rel="apple-touch-icon" sizes="76x76">
+<link href="/packs/assets/apple-touch-icon-114x114-Ch7jwTNh.png" rel="apple-touch-icon" sizes="114x114">
+<link href="/packs/assets/apple-touch-icon-120x120-W9xwzzUZ.png" rel="apple-touch-icon" sizes="120x120">
+<link href="/packs/assets/android-chrome-144x144-D-ewI-KZ.png" rel="apple-touch-icon" sizes="144x144">
+<link href="/packs/assets/apple-touch-icon-152x152-s3oy-zRw.png" rel="apple-touch-icon" sizes="152x152">
+<link href="/packs/assets/apple-touch-icon-167x167-DdVi4pJj.png" rel="apple-touch-icon" sizes="167x167">
+<link href="/packs/assets/apple-touch-icon-180x180-DSCV_HvQ.png" rel="apple-touch-icon" sizes="180x180">
+<link href="/packs/assets/apple-touch-icon-1024x1024-B3Tu3EqI.png" rel="apple-touch-icon" sizes="1024x1024">
+<link color="#6364FF" href="/packs/assets/logo-symbol-icon-BPfSbQlh.svg" rel="mask-icon">
+<link href="/manifest" rel="manifest">
+<script type="text/javascript">
+//<![CDATA[
+(function (element) {
+  const {colorScheme, contrast} = element.dataset;
+
+  const colorSchemeMediaWatcher = window.matchMedia('(prefers-color-scheme: dark)');
+  const contrastMediaWatcher = window.matchMedia('(prefers-contrast: more)');
+
+  const updateColorScheme = () => {
+    const useDarkMode = colorScheme === 'auto' ? colorSchemeMediaWatcher.matches : colorScheme === 'dark';
+
+    element.dataset.colorScheme = useDarkMode ? 'dark' : 'light';
+  };
+
+  const updateContrast = () => {
+    const useHighContrast = contrast === 'high' || contrastMediaWatcher.matches;
+
+    element.dataset.contrast = useHighContrast ? 'high' : 'default';
+  }
+
+  colorSchemeMediaWatcher.addEventListener('change', updateColorScheme);
+  contrastMediaWatcher.addEventListener('change', updateContrast);
+
+  updateColorScheme();
+  updateContrast();
+})(document.documentElement);
+
+//]]>
+</script>
+<meta name="theme-color" content="#181820" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta content="yes" name="mobile-web-app-capable">
+<title>Mastodon.social</title>
+<link rel="stylesheet" crossorigin="anonymous" href="/packs/assets/themes/default-BxfZ3p80.css" media="all">
+
+
+<script src="/packs/polyfills-D4wufmFf.js" crossorigin="anonymous" type="module"></script>
+<link rel="stylesheet" crossorigin="anonymous" href="/packs/assets/inert-1no54Nn4.css" media="all" id="inert-style">
+<script src="/packs/common-CChX-kiD.js" crossorigin="anonymous" type="module"></script><link rel="modulepreload" href="/packs/rolldown-runtime-BCiCTKAo.js" as="script" crossorigin="anonymous" integrity="sha384-hRn2+UjZGgmOQLG8qquidnoV9UXQuv+mkPyxJ7NmFgvXofZmJomj5JDzfmcUfwrW"><link rel="modulepreload" href="/packs/dist-CbfhLTox.js" as="script" crossorigin="anonymous" integrity="sha384-Bnz4RNN3H7xr1Yuo1yyPL7PSzbOA6F8SO36TA81Ymfv8hcQxOIt00qZPYSbf+n6E"><link rel="modulepreload" href="/packs/punycode-uhB_TUa1.js" as="script" crossorigin="anonymous" integrity="sha384-ae4P7R0mRgTNAJFUT94358at66hS5CMQej6BBqec8qBfoTA45B2H9LqESTmibTHm"><link rel="modulepreload" href="/packs/links-Bb_4vIIN.js" as="script" crossorigin="anonymous" integrity="sha384-BXE6pDnab/bpH3Bshpjlcxvn1PVXlRBJ7wUSluEOX85hFt65V7c05pwna2V5k2CK">
+<link rel="modulepreload" href="/packs/intl/en-DbN52Nod.js" as="script" crossorigin="anonymous" integrity="sha384-9JwxHEo0OAIaVf5KPTvyJep2WLL89WffAR+ug5cV7kGi9vFXoqWLESwCDh/oB4lb">
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="YDGTEkIlHXH6Ps6fdTB1QZE6ldefJ_dUfGMNq0sT0lEi2edNy9r0pGnpcwiEBYOG4QvKr0IVowKbgZadj0EMkQ">
+<meta content="1zBdQVoejp8lyKTadU+Z2A==" name="style-nonce" nonce="1zBdQVoejp8lyKTadU+Z2A==" property="csp-nonce">
+<link rel="stylesheet" href="https://mastodon.social/css/custom-e3b0c442.css" media="all">
+<meta content="noindex, noarchive" name="robots">
+<link href="https://kaspars.net" rel="canonical">
+
+</head>
+<body class="app-body">
+<div class="redirect">
+<div class="redirect__logo">
+<a href="/"><img alt="Mastodon" class="logo logo--icon" src="/packs/assets/logo-DXQkHAe5.svg"></a>
+</div>
+<div class="redirect__message">
+<h1>You are leaving mastodon.social.</h1>
+<p>If you trust this link, click it to continue.</p>
+<p><a rel="noopener" href="../../../../">https://kaspars.net</a></p>
+</div>
+</div>
+
+
+
+</body></html>
