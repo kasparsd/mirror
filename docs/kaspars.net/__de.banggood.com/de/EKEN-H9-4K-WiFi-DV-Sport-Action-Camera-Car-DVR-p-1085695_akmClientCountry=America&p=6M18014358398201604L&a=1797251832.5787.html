@@ -1,0 +1,836 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" lang="de"><head>
+    <script>
+
+    window.setDeviceId = function (deviceId) {
+        try {
+            window.localStorage.setItem('deviceId', deviceId);
+            window.deviceId = deviceId;
+        } catch (error) {
+            console.log(error);
+        }
+    };
+    window.getDeviceId = {
+        // 请求次数统计
+        index: 0,
+        // 初始化
+        init: function() {
+            var deviceId =  window.localStorage.getItem('deviceId');
+            if (deviceId) {
+                // 如果缓存有ID，直接发送
+                window.setDeviceId(deviceId);
+            } else {
+                // 没有ID，请求接口获取
+                this.getId();
+            }
+        },
+        loadJs: function(url, fnError) {
+            var _self = this;
+            var script = document.createElement('script');
+            script.type = 'text/javascript';
+            script.async = false;
+            script.src = url;
+            if (document.head.prepend) {
+                document.head.prepend(script);
+            } else {
+                var _script = document.getElementsByTagName('script')[0];
+                _script.parentNode.insertBefore(script, _script);
+            }
+            script.onerror = function () {
+                fnError && fnError();
+            }
+        },
+        getId: function() {
+            var _self = this;
+            _self.loadJs('https://web-device-id.banggood.com/deviceId', function () {
+                _self.reGetId();
+                var userAgent = (window.navigator && window.navigator.userAgent) || '';
+                _self.loadJs('https://www.tieszhu.com/e.html?__key=custom_event&event_label=manage&deviceIdPort=pc&deviceIdError=1&deviceIdIndex=' + _self.index + '&deviceIdUserAgent=' + userAgent);
+            });
+        },
+        // 如果请求失败，重新请求3次
+        reGetId: function() {
+            if (this.index >= 3) return;
+            this.index++;
+            this.getId();
+        }
+    };
+    window.getDeviceId.init();
+
+</script><meta name="referrer" content="no-referrer-when-downgrade">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="canonical" href="https://de.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+<title>Seite nicht gefunden - Banggood.com</title>
+<meta name="description" content="">
+<meta name="norton-safeweb-site-verification" content="4p71n-uarrm9rds-9o6rtwu2tffleogqmwmcv15qn5gclx6p534xcr8u-ch3mqrjfauohaqw7-j52svb294owid-3xd4lwvqbo4mdt9c5140m1uylbk-zcotf98i5cf8">
+        <meta content="index,follow" name="robots">
+    <meta content="no" http-equiv="imagetoolbar">
+<meta content="Banggood.com" name="author">
+<meta property="fb:admins" content="100003030824546">
+<meta property="fb:app_id" content="246353225430376">
+<meta property="fb:pages" content="1623589344611931">
+<meta property="fb:pages" content="127807294481877">
+<meta property="fb:pages" content="438886816177979">
+<meta name="google-site-verification" content="tu-6TOxLPIBswTWq201AYf_oRDGv4kzLgZaR6fP7TNU">
+<meta name="google-site-verification" content="RXBF1Xqow_YkWM76VBOo6bDgV_J4MOz-TAlNph9PppE">
+
+
+
+<meta name="msvalidate.01" content="3A526414F02AB11F2538095D656BECC5">
+
+
+<link rel="preload" as="font" crossorigin="anonymous" type="font/woff2" href="//s.staticbg.com/web/src/fonts/mem8YaGs126MiZpBA-UFVZ0b-min.48fd188.woff2">
+
+    				<link rel="alternate" hreflang="de" media="only screen and (max-width: 640px)" href="https://de-m.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+		        <link rel="alternate" href="android-app://com.banggood.client/http/www.banggood.com/">
+
+            <link rel="alternate" hreflang="en-us" href="https://usa.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+    <link rel="alternate" hreflang="en-gb" href="https://uk.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+    <link rel="alternate" hreflang="en-in" href="https://www.banggood.in/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+    <link rel="alternate" hreflang="en" href="https://www.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="ru-ru" href="https://ru.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="es-es" href="https://es.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="it-it" href="https://it.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="fr-fr" href="https://fr.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="pt-pt" href="https://pt.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+    <link rel="alternate" hreflang="pt-br" href="https://br.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="pl-pl" href="https://pl.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="de-de" href="https://de.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="ja-jp" href="https://jp.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="nl-nl" href="https://nl.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="ar" href="https://ar.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="tr-tr" href="https://tr.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+				<link rel="alternate" hreflang="el-el" href="https://gr.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+				<link rel="alternate" hreflang="hu-hu" href="https://hu.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+        <link rel="alternate" hreflang="x-default" href="https://www.banggood.com/EKEN-H9-4K-WiFi-DV-Sport-Action-Camera-Car-DVR-p-1085695.html">
+<link rel="icon" href="https://de.banggood.com/favicon.ico" type="image/x-icon">
+<link rel="Shortcut Icon" href="https://de.banggood.com/favicon.ico">
+<link rel="Bookmark" href="https://de.banggood.com/favicon.ico">
+<!-- dns-prefetch -->
+<meta http-equiv="X-dns-prefetch-control" content="on">
+<link rel="dns-prefetch" href="//css.banggood.com">
+<link rel="dns-prefetch" href="//img.staticbg.com">
+<link rel="dns-prefetch" href="//www.banggood.in">
+<link rel="dns-prefetch" href="//br.banggood.com">
+<link rel="dns-prefetch" href="//sea.banggood.com">
+<link rel="dns-prefetch" href="//ar.banggood.com">
+<link rel="dns-prefetch" href="//fr.banggood.com">
+<link rel="dns-prefetch" href="//de.banggood.com">
+<link rel="dns-prefetch" href="//connect.facebook.net">
+<link rel="dns-prefetch" href="//dccss.banggood.com">
+<link rel="dns-prefetch" href="//www.googleadservices.com">
+<link rel="dns-prefetch" href="//www.google-analytics.com">
+<script>
+	window.spm_version='1.4.54'</script>
+<script>
+
+window.ISBGPC = 1;
+window.bgdInfoData = {};
+window.onVisitBefore = function(sessionId, userId, customersId, unionId) {
+	bgdInfoData.sessionId = sessionId;
+	bgdInfoData.userId = userId;
+	bgdInfoData.customersId = customersId;
+	bgdInfoData.unionId = unionId;
+	if (window._RdAndDc_Store_arr) {
+		window._RdAndDc_Store_arr.forEach(function(fn) {
+			fn && fn();
+		});
+		delete window._RdAndDc_Store_arr;
+	}
+};
+
+</script>
+
+
+<script>
+var GL = {
+    'homeUrl': 'https:' != document.location.protocol ? 'http://de.banggood.com/' : 'https://de.banggood.com/',   	'limitUrl': 'https://trans.banggood.com/forwards/',
+    'withLangHomeUrl': 'https://de.banggood.com/',     'lang': 'de-DE',           'isWwwpre': '',
+    'runEnv': 'online',
+    'showGoogleTranslate': '0',
+    'isPageReverse': "0",        'emptyImg': '/templates/black/web/dev/static/img/empty.gif',      'isReqRecKey': "0",       'comName': 'shopcart',            'search': {          'rec': "",
+        'def': "Geben Sie Produkt-Keywords ein",
+        'act': "",
+        'cur': "Geben Sie Produkt-Keywords ein",
+        'del': "Lösen",
+        'history': "Geschichte lösen",
+        'recent': "Letzte Durchsuchungen",
+        'hot': "Heiß Suchen:"
+    },
+    'is_ordinary_user': "0",  
+    'language': {          LJ_ASK_18_TITLE: "Sind Sie über 18?",
+        LJ_ASK_18_TXT: "Dieser Abschnitt unserer Website enthält Inhalte für Erwachsene, bitte beantworten Sie die folgenden Fragen, bevor Sie auf diesen Bereich zugreifen können.",
+        LJ_ASK_18_YES: "Ja",
+        LJ_ASK_18_NO: "Noch nicht",
+        LJ_IS_MARRIED: "Ich bin schon verheiratet.",
+        LJ_IS_MARRIED_TXT: "Dieser Abschnitt unserer Website enthält Inhalte für Erwachsene, bitte beantworten Sie die folgenden Fragen, bevor Sie diesen Bereich ergreifen.",
+        LJ_FOR_MORE_EXCLUSIVE_OFFERS_BY: "Für mehr besonderen Rabatt",
+        LJ_CLICKING_HERE: "Klicken Sie hier",
+        LP_CANCEL: "Stornieren",
+        LP_YES: "Ja",
+        LP_NO: "Nein",
+        LP_U_HAVE_SELECTED_NO_ITEMS: "Sie haben noch keinen Artikel ausgewählt!",
+        LP_TRACKING_NUMBER_NO: "Keine Nachführung",
+        LA_COOKIE_DISABLE_TIPS: "Der Cookie wurde geschlossen. Wir verwenden Cookies, um Ihnen eine maßgeschneiderte, reaktionsschnelle und personalisierte Erfahrung zu bieten. Wenn Sie unsere Website weiterhin nutzen, gehen wir davon aus, dass Sie der Verwendung von Cookies gemäß der Cookie-Erklärung zustimmen. Bitte öffnen Sie den Cookie und aktualisieren Sie die Seite.",
+				LA_NOT_YOU: "Nicht du?",
+		LA_PC_SUBSCRIBE_WHATSAPP_BTN: "Abonnieren",
+		LA_WHATSAPP_ALERT_DESC4: "Bitte geben Sie eine gültige Telefonnummer ein.",
+		LA_CHOOSE_COUNTRY_TIP: "Bitte wählen Sie Ihr Land/Regio",
+		LA_SIDE_WA_CYEXH: "Fordern Sie hier Ihre exklusiven Gutscheine an",
+		LA_SIDE_WA_STYWA: "An Ihre WhatsApp senden",
+		LA_SIDE_WA_EC: "Exklusive Gutscheine",
+		LA_SIDE_WA_OS: "Bestellstatus",
+		LA_SIDE_WA_PR: "Erinnerung an Preissenkungen",
+		LA_SIDE_WA_WA: "Whatsapp",
+		LA_HELP_CENTER_SV: "Umfrage",
+				LA_COOKIE_ALLOW_CLOSE:"Zulassen und schließen",
+		LA_COOKIE_SETTINGS:"Cookie-Einstellungen",
+		LA_COOKIE_CONFIRM_CHOICES:"Meine Auswahl bestätigen",
+		LA_COOKIE_ALLOW_ALL:"Alles erlauben",
+    },
+
+    LA_QRCODE_DRI1_1: "Laden Sie die App herunter, um",
+    LA_QRCODE_DRI1_2: "3 US-Dollar",
+    LA_QRCODE_DRI1_3: "Rabattcoupon.",
+    LA_QRCODE_DRI2_1: "Laden Sie die App herunter, um das Maximum herauszuholen",
+    LA_QRCODE_DRI2_2: "25 US-Dollar",
+    LA_QRCODE_DRI2_3: "von Zulagen.",
+    LA_QRCODE_DRI3_1: "Laden Sie die App herunter, um",
+    LA_QRCODE_DRI3_2: "50 %",
+    LA_QRCODE_DRI3_3: "Rabatt auf das neue Benutzerkontingent.",
+    LA_QRCODE_DRI4_1: "Kaufen Sie über die Banggood-App ein und erhalten Sie Artikel für",
+    LA_QRCODE_DRI4_2: "$0",
+    LA_QRCODE_DRI4_3: "!",
+
+				LA_SUBSCRIBE_PHONE: "Telefonnummer",
+		LA_SUBSCRIBE_POLICY: "Ich stimme %a und %b zu.",
+		LA_SUBSCRIBE_POLICY_1: "Datenschutz-Bestimmungen",
+		LA_SUBSCRIBE_POLICY_2: "Nutzungsbedingungen",
+
+    'ship_lang_usa': {
+        LC_SHIPMENT_IPA_IPA:"IPA international Mail",
+    },
+
+    'ship_lang_uk': {
+        LC_SHIPMENT_UK_B2C_EU :"B2C Europa",
+        LC_SHIPMENT_UKPLI_UKPLI :"PLI International Mail",
+        LC_SHIPMENT_ROYAL3_ROYAL3 :"Uk Standard International Shipping",
+        LC_SHIPMENT_UKDHLGM_UKDHLGM :"DHL Global Mail",
+        LC_SHIPMENT_ROYAL5_ROYAL5 :"Royal Mail Zweite Klasse",
+        LC_SHIPMENT_ROYAL1_ROYAL1 :"UK Standardversand"
+    },
+    'G_SWITCH_CONFIG': "Schalterkonfiguration",       'errList': [],
+    'version': "20260603",
+    'cssDomain': "//s.staticbg.com",
+    'jsDomain': "//s.staticbg.com",
+    'fbCapiJson': null,       'tikTokPixel': null,       'kwaiPixel': null,   	'currentLang':"de-DE",//当前语言
+    isCartPage : '',
+    addressBookLang: {
+        name: 'Bitte geben Sie %s Zeichen anstelle von arabischen Ziffern ein',
+        namelang: 'Bitte geben Sie %s Zeichen in %d anstelle von arabischen Ziffern ein',
+        telephone: 'Bitte geben Sie eine %m-stellige Telefonnummer ein',
+        telephonelang: 'Bitte geben Sie eine %m-stellige Telefonnummer ein, die mit der Nummer %p . beginnt',
+        address: 'Bitte geben Sie %s Zeichen ein, die %i . enthalten',
+        addresslang: 'Bitte geben Sie %s-Zeichen in %d ein, die %i . enthalten',
+        city: 'Bitte geben Sie %s Zeichen ein',
+        citylang: 'Bitte geben Sie %s Zeichen in %d ein',
+        street: 'Bitte geben Sie %s Zeichen ein',
+        streetlang: 'Bitte geben Sie %s Zeichen in %d ein',
+        postcode: 'Bitte geben Sie %s Zeichen ein',
+        postcodeSuch: 'Bitte geben Sie %s Zeichen ein, z. B. %b-%a',
+        sensitiveWords: 'Bitte %d ausschließen',
+        langDistrict: 'Bezirk ist erforderlich',
+        langLength: 'Bitte geben Sie %s Zeichen ein',
+        langSupport: 'Bitte geben Sie nur Zeichen mit %d ein',
+        langUnsupport: 'Bitte geben Sie Zeichen ein, die %d ausschließen',
+        langMustType: 'Bitte geben Sie Zeichen ein, die %d enthalten',
+        langSenswords: 'Bitte schließen Sie %d aus',
+        lang: {
+					en: "English",
+					es: "Español",
+					pt: "Português",
+					ru: "Русский",
+					fr: "Français",
+					it: "Italiano",
+					de: "Deutsch",
+					jp: "日本語",
+					nl: "Nederlands",
+					tr: "Türkçe",
+					kr: "한국어",
+					ar: "العربية",
+					th: "ไทย",
+					sv: "Svenska",
+					no: "norsk Språk",
+					id: "bahasa indonesia",
+					da: "dansk",
+					cs: "čeština",
+					hi: "हिन्दी",
+					pl: "język polski",
+					iw: "עברית",
+					vn: "Tiếng việt",
+					el: "Ελληνικά",
+					hu: "Magyar",
+					sk: "slovenský jazyk"
+				}
+    }
+};
+
+window.addEventListener && window.addEventListener('error', function(ev) {
+    GL.errList.push(ev)
+}, true)
+
+
+
+if (window.top.window.location.host == 'bi.banggood.com') {
+    document.domain = 'banggood.com'
+}
+if (document.domain.indexOf('banggood') < 0) {
+	window.location.href = 'https://www.banggood.com'
+}
+
+</script>
+
+<script>
+    window.webPushStatus =  0 ;
+    window.wareImgMap = {"CN":"https:\/\/img.staticbg.com\/warehouse\/Earth.png","HK":"https:\/\/img.staticbg.com\/warehouse\/Earth.png","CNBY":"https:\/\/img.staticbg.com\/warehouse\/Earth.png","GWTR":"https:\/\/img.staticbg.com\/warehouse\/Earth.png","USA":"https:\/\/img.staticbg.com\/warehouse\/US.png","US":"https:\/\/img.staticbg.com\/warehouse\/US.png","AE":"https:\/\/img.staticbg.com\/warehouse\/AE.png","AU":"https:\/\/img.staticbg.com\/warehouse\/AU.png","BR":"https:\/\/img.staticbg.com\/warehouse\/BR.png","CL":"https:\/\/img.staticbg.com\/warehouse\/CL.png","JP":"https:\/\/img.staticbg.com\/warehouse\/JP.png","MX":"https:\/\/img.staticbg.com\/warehouse\/MX.png","RU":"https:\/\/img.staticbg.com\/warehouse\/RU.png","SA":"https:\/\/img.staticbg.com\/warehouse\/SA.png","UK":"https:\/\/img.staticbg.com\/warehouse\/UK.png","ZA":"https:\/\/img.staticbg.com\/warehouse\/ZA.png","EU":"https:\/\/img.staticbg.com\/warehouse\/OUMENG.png","FR":"https:\/\/img.staticbg.com\/warehouse\/OUMENG.png","ES":"https:\/\/img.staticbg.com\/warehouse\/OUMENG.png","CZ":"https:\/\/img.staticbg.com\/warehouse\/OUMENG.png","PL":"https:\/\/img.staticbg.com\/warehouse\/OUMENG.png","NL":"https:\/\/img.staticbg.com\/warehouse\/OUMENG.png","IT":"https:\/\/img.staticbg.com\/warehouse\/OUMENG.png"};
+</script>
+<script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3113667545361330" crossorigin="anonymous"></script>
+    <link rel="stylesheet" type="text/css" href="//s.staticbg.com/web/src/css/common.css?v=2024082220260528">
+
+    <link rel="stylesheet" type="text/css" href="//s.staticbg.com/web/src/css/404_details_not_found.css?v=20240822202208161110">
+</head>
+<body class="cntr-1200">
+
+         
+<header data-spm="000000002" id="header">     
+    <div data-spm="0000000aN" class="header-main header-main-new">     <div data-spm="0000000aO" class="header-main-wrap">
+        <div data-spm="0000000aP" class="header-mid-wrap header-logo">
+            <h1 data-spm="0000000aQ">
+                <a data-spm="0000000aR" href="https://de.banggood.com/" dpid="top_banggood_image_170412|home|1100100144" title="Banggood">
+                </a>
+            </h1>
+        </div>
+
+        <div data-spm="0000000aS" class="header-mid-wrap header-mid hotfix">
+            <form data-spm="0000000aT" class="header-form" action="https://de.banggood.com/index.php" method="get">
+				                <input data-spm="0000000aU" name="keywords" class="header-search" dpid="top_search_text_170412|home|1100100147" type="text" autocomplete="off" maxlength="150" value="">
+                <label data-spm="0000000aV" for="header-submit" class="header-submit">
+                    <i data-spm="0000000aW" class="iconfont icon-search_new"></i>
+                    <input data-spm="0000000aX" type="submit" name="header-submit" data-hinit-search="top_hintSearch_button_190729|home|19204014542||de-DE|system" data-userentry-search="top_search_button_170412|home|1100100148" dpid="top_search_button_170412|home|1100100148" value="search">
+                </label>
+                <div data-spm="0000000aY" class="header-search-tips">
+                                    </div>
+                <input data-spm="0000000aZ" type="hidden" name="com" value="search">
+                <input data-spm="0000000b0" type="hidden" name="from" value="nav">
+                <input data-spm="0000000b1" type="hidden" name="hint_search_active" value="0">
+                <input data-spm="0000000b2" type="hidden" name="hint_search_tagname" value="">
+                <input data-spm="0000000b3" type="hidden" name="hint_search_url" value="">
+            </form>
+                        <dl data-spm="0000000b4" class="header-search-words">
+                <dt data-spm="0000000b5">Online Einkaufen:</dt>
+                <div data-spm="0000000b6" class="header-search-hot-wrap">
+                                    </div>
+            </dl>
+        </div>
+
+								<div data-spm="0000004Yv" class="header-mid-wrap header-download-app">
+					<div data-spm="0000004Yw" class="app-entry app-drainage-entry-hover" data-position="1">
+						<div data-spm="0000004Yx" class="app-icon">
+							<i data-spm="0000004Yy" class="iconfont icon-qrcode_new"></i>
+						</div>
+						<div data-spm="0000004Yz" class="app-content">
+							<div data-spm="0000004YA" class="app-title">Download the</div>
+							<div data-spm="0000004YB" class="app-sub">Banggood App</div>
+						</div>
+					</div>
+					<div data-spm="0000004YC" class="app-pop">
+						<div data-spm="0000004YD" class="app-pop-inner">
+							<div data-spm="0000004YE" class="qrcode">
+								<span data-spm="0000004YF" class="img"></span>
+							</div>
+
+							<div data-spm="0000004YG" class="app-pop-content">
+								<div data-spm="0000004YS" class="app-pop-title">Laden Sie die App herunter und erhalten Sie</div>
+								<div data-spm="0000004YT" class="app-pop-sub"><span data-spm="0000004YU" class="app-pop-price">3 US-Dollar</span><span data-spm="0000004YV"> Rabattgutschein</span></div>
+								<div data-spm="0000004YH" class="app-pop-foot">
+									<a data-spm="0000004YI" class="app-pop-btn app-drainage-link" href="https://banggood.onelink.me/zMT7/bgwww001?install_source=www&amp;bid=84847&amp;drainage_position=1" data-position="1" data-type="ios" target="_blank">
+										<span data-spm="0000004YJ" class="iconfont icon-iOS_new"></span>
+										<span data-spm="0000004YK">iOS</span>
+									</a>
+									<a data-spm="0000004YL" class="app-pop-btn app-drainage-link" href="https://banggood.onelink.me/zMT7/bgwww001?install_source=www&amp;bid=84847&amp;drainage_position=1" data-position="1" data-type="android" target="_blank">
+										<span data-spm="0000004YM" class="iconfont icon-Android_new"></span>
+										<span data-spm="0000004YN">Android</span>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+        <div data-spm="0000000b7" class="header-mid-wrap header-shipto">
+            <div data-spm="0000000b8" class="header-shipto-title"></div>             <div data-spm="0000000b9" class="header-shipto-dropmenu loading">
+
+                                  <label data-spm="0000000ba" class="shipto-addr">
+                    <strong data-spm="0000000bb">Versand nach:</strong>
+                    <div data-spm="0000000bc" class="shipto-title" dpid="top_country_datalist_210806|home|21235045934">
+                        <div data-spm="0000000bd" class="shipto-input country-flags ns">
+                                                    </div>
+                        <i data-spm="0000000be" class="arrow1"></i>
+                    </div>
+                    <div data-spm="0000000bf" class="shipto-downWrap">
+                        <div data-spm="0000000bg" class="shipto-search">
+                            <input data-spm="0000000bh" type="text" autocomplete="off" placeholder="Schnellsuche">
+                        </div>
+                        <div data-spm="0000000bi" class="shipto-listWrap">
+                            <ul data-spm="0000000bj" class="shipto-list country-flags"></ul>
+                        </div>
+                        <div data-spm="0000000bk" class="shipto-barWrap">
+                            <div data-spm="0000000bl" class="shipto-bar"></div>
+                        </div>
+                    </div>
+                </label>
+
+                                <label data-spm="0000000bm" class="shipto-addr2" style="display: none;">
+                    <div data-spm="0000000bn" class="shipto-title2">
+                        <div data-spm="0000000bo" class="shipto-input2 ns"></div>
+                        <i data-spm="0000000bp" class="arrow1"></i>
+                    </div>
+                    <div data-spm="0000000bq" class="shipto-downWrap2">
+                        <div data-spm="0000000br" class="shipto-search2">
+                            <input data-spm="0000000bs" type="text" autocomplete="off" placeholder="Schnellsuche">
+                        </div>
+                        <div data-spm="0000000bt" class="shipto-listWrap2">
+                            <ul data-spm="0000000bu" class="shipto-list2"></ul>
+                        </div>
+                        <div data-spm="0000000bv" class="shipto-barWrap2">
+                            <div data-spm="0000000bw" class="shipto-bar2"></div>
+                        </div>
+                    </div>
+                </label>
+
+								<label data-spm="0000000bx" class="shipto-countryWebsite country-website">
+                    <strong data-spm="0000000by" class="country-text">Sprache:</strong>
+                    <div data-spm="0000000bz" class="country-website-title" dpid="top_selectLanguage_datalist_170412|home|1100100143">
+                        <div data-spm="0000000bA" class="country-website-input">
+						</div>
+                        <i data-spm="0000000bB" class="arrow1"></i>
+                    </div>
+                    <div data-spm="0000000bC" class="shipto-country-dropWrap">
+						<div data-spm="0000000bD" class="language-search">
+                            <input data-spm="0000000bE" type="text" autocomplete="off" placeholder="Schnellsuche">
+                        </div>
+                        <div data-spm="0000000bF" class="shipto-country-listWrap">
+                            <ul data-spm="0000000bG" class="shipto-country-list">
+                            </ul>
+                        </div>
+                        <div data-spm="0000000bH" class="shipto-country-barWrap">
+                            <div data-spm="0000000bI" class="shipto-country-bar"></div>
+                        </div>
+                    </div>
+                </label>
+
+                                <label data-spm="0000000bJ" class="shipto-currency">
+                    <strong data-spm="0000000bK">Währung:</strong>
+                    <div data-spm="0000000bL" class="currency-title" dpid="top_Currency_datalist_210806|home|21235050027">
+                        <div data-spm="0000000bM" class="currency-input ns">
+                                                    </div>
+                        <i data-spm="0000000bN" class="arrow1"></i>
+                    </div>
+                    <div data-spm="0000000bO" class="currency-downWrap">
+						<div data-spm="0000000bP" class="currency-search">
+                            <input data-spm="0000000bQ" type="text" autocomplete="off" placeholder="Schnellsuche">
+                        </div>
+                        <div data-spm="0000000bR" class="currency-listWrap">
+                            <ul data-spm="0000000bS" class="currency-list cf"></ul>
+                        </div>
+                        <div data-spm="0000000bT" class="currency-barWrap">
+                            <div data-spm="0000000bU" class="currency-bar"></div>
+                        </div>
+                    </div>
+                </label>
+
+                                <div data-spm="0000000bV" class="btns">
+                    <input data-spm="0000000bW" type="button" class="confirm" value="Speichern" data-refresh="0">
+                </div>
+            </div>
+        </div>
+
+        <div data-spm="0000000bX" class="header-mid-wrap header-user-wrap">
+            <ul data-spm="0000000bY" class="header-account">
+                <li data-spm="0000000bZ" class="header-user">
+                    <div data-spm="0000000c0" class="header-user-title">
+                        <i data-spm="0000000c1" class="header-user-icon sp"></i>
+                        <span data-spm="0000000c2" class="header-user-door">
+                            <a data-spm="0000000c3" class="hello" href="javascript:void(0);">Hallo</a>
+                            <a data-spm="0000000c4" class="header-user-sign" href="https://de.banggood.com/login.html">Einloggen</a>
+                            <a data-spm="0000000c5" class="header-user-join" href="https://de.banggood.com/login.html?pannel=register">Teilnehmen</a>
+                        </span>
+                                            </div>
+                    <div data-spm="0000000c6" class="header-user-info">
+                        <a data-spm="0000000c7" class="header-user-signBtn" dpid="top_SignIn_button_180104|home|182202735" href="https://de.banggood.com/login.html">Einloggen</a>
+                        <a data-spm="0000000c8" class="header-user-joinBtn only-home-page" dpid="top_StartHere_button_180104|home|182202736" href="https://de.banggood.com/login.html?pannel=register">Uns teilnehmen</a>
+                        <div data-spm="0000000c9" class="header-user-joinText2">Neukunde?
+                            <a data-spm="0000000ca" href="javascript:void(0);" dpid="top_StartHere_button_180104|home|182202736">Hier starten.</a>
+                        </div>
+                        <ul data-spm="0000000cb" class="header-user-entry">
+                            <li data-spm="0000000cc"><a data-spm="0000000cd" dpid="top_MyAccount_button_180104|home|182202737" href="https://de.banggood.com/index.php?com=account" rel="nofollow">Mein Konto</a></li>
+                            <li data-spm="0000000ce"><a data-spm="0000000cf" dpid="top_MyOrders_button_180104|home|182202738" href="https://de.banggood.com/index.php?com=account&amp;t=ordersList" rel="nofollow">Meine Bestellungen</a></li>
+                            <li data-spm="0000000cg"><a data-spm="0000000ch" dpid="top_MyWishlist_button_180104|home|182202739" href="https://de.banggood.com/index.php?com=account&amp;t=wishlist" rel="nofollow">Meiner Wunschzettel</a></li>
+                            <li data-spm="0000000ci"><a data-spm="0000000cj" dpid="top_MyCoupon_button_180104|home|182202740" href="https://de.banggood.com/index.php?com=account&amp;t=myCoupons" rel="nofollow">Meine Gutschein</a></li>
+                            <li data-spm="0000000ck"><a data-spm="0000000cl" dpid="top_MyReferrals_button_180104|home|182202742" href="https://de.banggood.com/allowaceinvite.html" rel="nofollow">Empfehlen und 10 US-Dollar erhalten</a></li>
+                                                                                </ul>
+                    </div>
+                </li>
+                <li data-spm="0000000cq" class="header-cart">
+                    <a data-spm="0000000cr" class="header-cart-title" dpid="top_shopCart_button_170412|home|1100100155" href="https://de.banggood.com/shopping_cart.html" rel="nofollow">
+                        <i data-spm="0000000cs" class="header-cart-num">0</i>
+                        <i data-spm="0000000ct" class="header-cart-icon iconfont icon-cart_new"></i>
+                    </a>
+                    <div data-spm="0000000cu" class="header-cart-info">                      </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+    <div data-spm="0000000cv" class="header-nav header-nav-new ">
+    <nav data-spm="0000000cw" class="header-nav-wrap">
+        <ul data-spm="0000000cx" class="header-nav-list cf">
+            <li data-spm="0000000cy" class="header-category">
+                <div data-spm="0000000cz" class="header-category-title">
+                    <a data-spm="0000000cA" href="/all-wholesale-products.html?from=nav" dpid="top_Shopallcategories_button_190730|home|19209225034" class="cate-nav-go">Kategorien</a>
+                    <i data-spm="0000000cB" class="arrow6"></i>
+				</div>
+				<div data-spm="0000000cC" class="header-category-cnt">
+                                    </div>
+            </li>
+        </ul>
+    </nav>
+</div></header>
+<div data-spm="0000004Fl" class="common-gdpr-container">
+		<div data-spm="0000001Bk" class="modal-cookie" style="display: none;">
+		<div data-spm="0000001Bl" class="cookie-pop-main">
+			<div data-spm="0000001Bm" class="cookie-pop-content">
+				<p data-spm="0000001Bn" class="cookie-content-1">
+					Bei Banggood verwenden wir Cookies und andere ähnliche Technologien, um Ihnen wesentliche Funktionen bereitzustellen und aggregierte Statistiken zu erstellen.
+				</p>
+				<p data-spm="0000001Bo" class="cookie-content-2">
+					Wir verwenden auch optionale Cookies für ein besseres Erlebnis mit:
+				</p>
+				<ul data-spm="0000001Bp" class="cookie-content-3">
+					<li data-spm="0000001Bq">
+						·Optimieren Sie Ihr Navigationserlebnis
+					</li>
+					<li data-spm="0000001Br">
+						·Messen und analysieren Sie die Leistung unserer Websites
+					</li>
+					<li data-spm="0000001Bs">
+						·Zeigen Sie Ihnen personalisierte Inhalte
+					</li>
+				</ul>
+				<div data-spm="0000001Bt" class="cookie-content-4">
+					<p data-spm="0000001Bv">
+						Sie können sich über die „Cookie-Einstellungen“ dafür entscheiden, bestimmte Arten von Cookies nicht zuzulassen.<br> Wenn Sie mehr darüber erfahren möchten, können Sie zum Ende der Seite wischen, um die <a href="/help_center/question_category.html?catid=196&amp;artid=2426" class="rule-prp" target="_blank">Datenschutzrichtlinie</a> anzuzeigen
+					</p>
+				</div>
+			</div>
+			<button data-spm="0000001Bw" class="cookie-setting">Cookie-Einstellungen</button>
+			<button data-spm="0000001Bx" class="confirm">Zulassen und schließen</button>
+		</div>
+	</div>
+	
+		<div data-spm="0000001By" class="modal modal-setting-cookie" style="display: none;">
+		<div data-spm="0000001Bz" class="setting-pop-main">
+			<h1 data-spm="0000001BA" class="setting-content-1">Willkommen bei Banggood,</h1>
+			<i data-spm="0000001BB" class="iconfont close2_new icon-close_new1 cookie-setting-close"></i>
+			<div data-spm="0000001BC" class="setting-content">
+			<p data-spm="0000001BD" class="setting-content-2">Wenn Sie eine Website besuchen, kann diese Informationen in Ihrem Browser speichern oder abrufen, meistens in Form von Cookies. Diese Informationen können sich auf Sie, Ihre Präferenzen oder Ihr Gerät beziehen und werden hauptsächlich verwendet, damit die Website so funktioniert, wie Sie es erwarten. Die Informationen identifizieren Sie normalerweise nicht direkt, können Ihnen jedoch ein personalisierteres Web-Erlebnis bieten.</p>
+			<p data-spm="0000001BE" class="setting-content-2">Da wir Ihr Recht auf Privatsphäre respektieren, können Sie bestimmte Arten von Cookies ablehnen. Das Blockieren einiger Arten von Cookies kann jedoch Ihre Erfahrung mit der Website und den Diensten, die wir anbieten können, beeinträchtigen.</p>
+			<h1 data-spm="0000001BF" class="setting-content-3">Sie erlauben:</h1>
+			<div data-spm="0000001BG" class="checkbox">
+				<div data-spm="0000001BH" class="no-select">
+					<div data-spm="0000001BI" class="checkboxes iconfont icon-Select-new" name="strictly" id="strictly"></div>
+				</div>
+				<div data-spm="0000001BJ" class="setting-content-4">
+					Unbedingt erforderliche Cookies (erforderlich)
+				</div>
+			</div>
+			<div data-spm="0000001BK" class="setting-content-5">
+				Diese Cookies sind notwendig, damit Sie auf unserer Website surfen und ihre grundlegenden Dienste nutzen können, und sie erfordern nicht Ihre Zustimmung. Diese Cookies ermöglichen es uns, Ihnen die wesentlichen Funktionen der Website anzubieten (Kontozugriff, verwendete Sprache, abgespielte Bestellung, Zahlung). usw.) und können auch zur Identitätsprüfung und Sicherheit verwendet werden. Wenn Sie sie deaktivieren, können wir Ihre grundlegende Anfrage nicht erfüllen.
+			</div>
+			<div data-spm="0000001BL" class="checkbox">
+				<div data-spm="0000001BM" class="checkboxes" name="statistics" id="statistics"></div>
+				<div data-spm="0000001BN" class="setting-content-4">
+					Statistik-Cookies
+				</div>
+			</div>
+			<div data-spm="0000001BO" class="setting-content-5">
+				Diese Cookies sammeln anonyme Informationen über Ihr Online-Betriebsverhalten, die uns helfen, den Aufbau der Website zu verbessern. Wenn Sie diese Cookies ablehnen, können Sie möglicherweise bestimmte Funktionen unserer Websites und Dienste nicht nutzen.
+			</div>
+			<div data-spm="0000001BP" class="checkbox">
+				<div data-spm="0000001BQ" class="checkboxes" name="preferences" id="preferences"></div>
+				<div data-spm="0000001BR" class="setting-content-4">
+					Präferenz-Cookies
+				</div>
+			</div>
+			<div data-spm="0000001BS" class="setting-content-5">
+				Diese Cookies ermöglichen es uns, die Entscheidungen zu speichern, die Sie bezüglich Ihrer Präferenzen getroffen haben, z. B. welche Sprache Sie bevorzugen. Wenn Sie diese Cookies ablehnen, haben Sie möglicherweise das Gefühl, dass die Effizienz beim Surfen im Internet abgenommen hat.
+			</div>
+			<div data-spm="0000001BT" class="checkbox">
+				<div data-spm="0000001BU" class="checkboxes" name="marketing" id="marketing"></div>
+				<div data-spm="0000001BV" class="setting-content-4">
+					Marketing-Cookies
+				</div>
+			</div>
+			<div data-spm="0000001BW" class="setting-content-5">
+				Diese Cookies führen personalisierte Aktivitäten durch, um Produkte und Dienstleistungen zu bewerben, die Sie interessieren. Wenn Sie diese Cookies ablehnen, sehen Sie immer noch Werbung, die für Ihr Interesse oder Ihre Nachfrage nicht sehr relevant ist.
+			</div>
+			</div>
+			<div data-spm="0000001BX" class="setting-button">
+				<button data-spm="0000001BY" class="cancel">Cookie-Einstellungen</button>
+				<button data-spm="0000001BZ" class="confirm">Zulassen und schließen</button>
+			</div>
+		</div>
+	</div>
+</div>
+
+	<div class="wrap nofound-item">
+        <img src="//s.staticbg.com/web/src/img/404/shopping.png" class="img">
+        <div class="text">Die Ware ist ausverkauft und andere Waren können gekauft werden.</div>
+	</div>
+
+	<div class="nofoundrec-item js-nofoundrec-item">
+        <div class="title-item">
+            <h3 class="wrap">beste Empfehlung für Sie</h3>
+        </div>
+        <div class="wrap">
+            <div class="goodlist-item-box js-goodlist">
+                <div class="loading"></div>
+            </div>
+        </div>
+    </div>
+    
+        <aside id="oldaside" class="de-DE">
+    <ul class="oldaside-bar">
+                <li class="survey-btn">
+            <a href="https://de.banggood.com/index.php?com=survey&amp;t=oaSurvey" target="_blank" class="sp"></a>
+            <span class="tips">Zufriedenheit Umfrage</span>
+        </li>
+                <li class="app-btn" dpid="right_downLoadApp_button_180613|flashDeals|18163012831">
+            <i class="sp phone-icon"></i>
+            <div class="app">
+                <div class="downbox">
+                    <span class="info">Laden Sie die App herunter, um einen exklusiven <b> 10% Rabatt <!-- b--> zu erhalten</b></span><b>
+                    <span class="img">
+                        <img src="/templates/black/web/dev/static/img/empty.gif" alt="">
+                    </span>
+                    <h4>Laden Sie unsere Cool kostenlose App herunter!</h4>
+
+                    <ul id="fixedmobilebox_item">
+                        <li><a class="iphone" href="https://banggood.onelink.me/zMT7/wwwiOSDownload?utm_source={&amp;utm_medium={"></a></li>
+                        <li><a class="android" href="https://banggood.onelink.me/zMT7/wwwAndroidDownload?utm_source={&amp;utm_medium={"></a></li>
+                    </ul>
+                </b></div><b>
+            </b></div><b>
+        </b></li><b>
+        <li class="totop-button">
+            <span class="arrow"><i><i></i></i></span>
+        </li>
+    </b></ul><b>
+</b></aside><b>
+        <footer id="footer">
+        <div data-spm="0000000rF" class="footer-main">
+	<div data-spm="0000000rG" class="footer-about wrap">
+        <div data-spm="0000000rH" class="column column1">
+            <dl data-spm="0000000rI">
+                <dt data-spm="0000000rJ">Lerne uns kennen</dt>
+                <dd data-spm="0000000rK"><a data-spm="0000000rL" href="https://de.banggood.com/aboutBanggood.html" dpid="bottom_OurCompany_button_180104|home|1100100357" rel="nofollow">
+                                                Über Banggood.com
+                                        </a></dd>
+                <!-- <dd><a href="https://de.banggood.com/Return-policy_hl104" dpid="bottom_OurCompany_button_180104|home|182202772" rel="nofollow">Rücknahmegarantie</a></dd> -->
+                <dd data-spm="0000000rM"><a data-spm="0000000rN" href="https://de.banggood.com/help_center/question_category.html?catid=211" dpid="bottom_OurCompany_button_180104|home|1100100357" rel="nofollow">Garantien &amp; Rückgaberecht</a></dd>
+                <dd data-spm="0000000rO"><a data-spm="0000000rP" href="https://de.banggood.com/Contact-Us_hi111" dpid="bottom_CantactUs_button_180104|home|182202773" rel="nofollow">Kontaktieren Sie uns&nbsp;</a></dd>
+                <dd data-spm="0000000rQ"><a data-spm="0000000rR" href="https://de.banggood.com/help_center" dpid="bottom_CantactUs_button_180104|home|182202773" rel="nofollow">Hilfezentrum</a></dd>
+                <dd data-spm="0000000rS"><a data-spm="0000000rT" href="https://de.banggood.com/sitemap.html" dpid="bottom_OurCompany_button_180104|home|182202772">Seite Landkarte</a></dd>
+                <dd data-spm="0000000rU"><a data-spm="0000000rV" href="https://de.banggood.com/help_center/question_category.html?catid=201&amp;artid=1347" dpid="bottom_OurCompany_button_180104|home|182202772" rel="nofollow">Geistiges Eigentum Ansprüche</a></dd>
+
+                                            </dl>
+        </div>
+
+        <div data-spm="0000000s8" class="column column2">
+            <dl data-spm="0000000s9">
+                <dt data-spm="0000000sa">Zahlung &amp; Versand</dt>
+                <dd data-spm="0000000sb"><a data-spm="0000000sc" href="https://de.banggood.com/help_center/question_category.html?catid=206" dpid="bottom_Payment_button_180104|home|182202774" rel="nofollow">Zahlungsarten</a></dd>
+                <dd data-spm="0000000sd"><a data-spm="0000000se" href="https://de.banggood.com/help_center/question_category.html?catid=206&amp;artid=1416" dpid="bottom_Payment_button_180104|home|182202774" rel="nofollow">BGpay-Anweisung</a></dd>
+                                <dd data-spm="0000000sf"><a data-spm="0000000sg" href="https://de.banggood.com/help_center/question_category.html?catid=209" dpid="bottom_Payment_button_180104|home|182202774" rel="nofollow">Versand-Anleitung</a></dd>
+                <dd data-spm="0000000sh"><a data-spm="0000000si" href="https://de.banggood.com/help_center/question_category.html?catid=209&amp;artid=1581" dpid="bottom_Payment_button_180104|home|182202774" rel="nofollow">Orte bitte, wohin wir liefern</a></dd>
+                <dd data-spm="0000000sj"><a data-spm="0000000sk" href="https://de.banggood.com/help_center/question_category.html?catid=209&amp;artid=1582" dpid="bottom_Payment_button_180104|home|182202774" rel="nofollow">Voraussichtliche Lieferzeit</a></dd>
+
+            </dl>
+            <dl data-spm="0000000sl">
+                <dt data-spm="0000000sm">Partnerschaft-Programme</dt>
+                                  <dd data-spm="0000000sn"><a data-spm="0000000so" href="https://de.banggood.com/index.php?com=dropshipcenter&amp;t=login" dpid="bottom_Partnership_button_180104|home|182202775" rel="nofollow">Versand fallen lassen</a></dd>
+                                <dd data-spm="0000000sp"><a data-spm="0000000sq" href="https://de.banggood.com/help_center/question_category.html?catid=289&amp;artid=1627" dpid="bottom_Partnership_button_180104|home|182202775" rel="nofollow">Bewertung-Klub</a></dd>
+                <dd data-spm="0000000sr"><a data-spm="0000000ss" href="https://de.banggood.com/Affiliate.html" dpid="bottom_Partnership_button_180104|home|182202775" rel="nofollow">Allianz-Programm</a></dd>
+                                <dd data-spm="0000000st"><a data-spm="0000000su" href="https://de.banggood.com/Wholesale.html" dpid="bottom_Partnership_button_180104|home|182202775" rel="nofollow">Großhandelsprogramm</a></dd>
+                                            </dl>
+        </div>
+        <div data-spm="0000000sz" class="column column3">
+            <div data-spm="00000053e" class="footer-subscription"></div>
+            <dl data-spm="0000000sA" class="footer-app">
+                <dt data-spm="0000000sB">Lade App herunter</dt>
+                <dd data-spm="0000000sC" class="cf" id="checkoutappdownload">                     <div data-spm="0000000sD" class="btns">
+												<span data-spm="0000000sE" class="apple" dpid="down_iosDownload_button_20210125|home|2159052823">
+														<a data-spm="0000000sF" class="iconfont icon-iOS_new app-drainage-link" href="https://banggood.onelink.me/zMT7/bgwww004?install_source=www&amp;utm_source=&amp;utm_medium=&amp;bid=84850&amp;drainage_position=4" rel="nofollow" target="_blank" data-position="4" data-type="ios"></a>
+												</span>
+                        <span data-spm="0000000sG" class="android" dpid="down_googlePlayDownload_button_20210125|home|2159052824">
+														<a data-spm="0000000sH" class="iconfont icon-Android_new app-drainage-link" href="https://banggood.onelink.me/zMT7/bgwww004?install_source=www&amp;utm_source=&amp;utm_medium=&amp;bid=84850&amp;drainage_position=4" rel="nofollow" target="_blank" data-position="4" data-type="android"></a>
+												</span>
+                    </div>
+                    <div data-spm="0000000sI" class="qrcode app-drainage-entry-hover" data-position="4">
+                        <i data-spm="0000000sJ" class="iconfont icon-qrcode_new"></i>
+                        <span data-spm="0000000sK">QR-Code</span>
+                        <div data-spm="0000000sL" class="qrimg">
+                            <i data-spm="0000000sM" class="img"></i>
+                            <p data-spm="0000000sN">Scannen Sie den QR-Code zum Herunterladen</p>
+                        </div>
+                    </div>
+                </dd>
+            </dl>
+
+            <dl data-spm="0000000sO" class="footer-connect cf">
+                <dt data-spm="0000000sP">Uns folgen</dt>
+                																																<dd data-spm="0000000tc" dpid="bottom_facebook_button_190415|home|19104022116"><a data-spm="0000000td" class="facebook" target="_blank" rel="nofollow" href="https://www.facebook.com/BanggoodDeutschland/"><i data-spm="0000001Mo" class="iconfont icon-ic_facebook"></i></a></dd>
+											
+																																					<dd data-spm="0000000ty" dpid="bottom_instagram_button_190415|home|19104022136"><a data-spm="0000000tz" class="instagram" target="_blank" rel="nofollow" href="https://www.instagram.com/banggood/"><i data-spm="0000001Mz" class="iconfont icon-ic_Instagram"></i></a></dd>
+																								                    
+                                        <dd data-spm="0000000tK" dpid="bottom_youtube_button_190415|home|19104022155"><a data-spm="0000000tL" class="youtube" target="_blank" rel="nofollow" href="https://www.youtube.com/user/BanggoodTV"><i data-spm="0000001MF" class="iconfont icon-ic_youtube"></i></a></dd>
+                    
+                                        <dd data-spm="0000000tU" dpid="bottom_twitter_button_190415|home|19104022214"><a data-spm="0000000tV" class="twitter" target="_blank" rel="nofollow" href="https://twitter.com/Banggood"><i data-spm="0000001MK" class="iconfont icon-ic_twitter"></i></a></dd>
+                    
+
+                                                                    <dd data-spm="0000000tY" dpid="bottom_pinterest_button_190415|home|19104022300"><a data-spm="0000000tZ" class="pin" target="_blank" rel="nofollow" href="https://www.pinterest.com/banggoodonline/"><i data-spm="0000001MM" class="iconfont icon-ic_pinterest"></i></a></dd>
+                                            
+                    
+                                        <dd data-spm="0000000u0" dpid="bottom_vk_button_190415|home|19104022317"><a data-spm="0000000u1" class="vk" target="_blank" rel="nofollow" href="https://vk.com/banggood"><i data-spm="0000001MN" class="iconfont icon-ic_vk"></i></a></dd>
+                    
+                                                                    <dd data-spm="0000000u6" dpid="bottom_blogBanggood_button_190415|home|19104022332"><a data-spm="0000000u7" class="blog" target="_blank" rel="nofollow" href="https://blog.banggood.com/"><i data-spm="0000001MQ" class="iconfont icon-ic_blog"></i></a></dd>
+                                            
+                                            <dd data-spm="0000000u8" dpid="bottom_reddit_button_190415|home|19104022441"><a data-spm="0000000u9" class="reddit" target="_blank" rel="nofollow" href="https://www.reddit.com/r/Banggoodfans/"><i data-spm="0000001MR" class="iconfont icon-ic_reddit"></i></a></dd>
+                    
+                    
+                    
+                    <dd data-spm="0000001MS" dpid="bottom_whatsApp_button_220124|home|2223045550"><a data-spm="0000001MT" class="whatsapp" target="_blank" rel="nofollow" href="https://wa.me/message/4R66JBSDQMCJJ1"><i data-spm="0000001MU" class="iconfont icon-whatsapp"></i></a></dd>
+                    <dd data-spm="00000048y"><a data-spm="00000048z" class="messenger" target="_blank" rel="nofollow" href="https://m.me/1940231029374465?ref=engagement:1lql:0"><i data-spm="00000048A" class="iconfont icon-ic_messenger1"></i></a></dd>
+                            </dl>
+
+            <div data-spm="0000000ug" class="copyright">
+                <div data-spm="0000000uh" class="years">© 2006-2026 Banggood</div>
+								
+                <div data-spm="0000000ui" class="links">
+                    <a data-spm="0000000uj" href="https://de.banggood.com/help_center/question_category.html?catid=226&amp;artid=2427" dpid="bottom_OurCompany_button_180104|home|1100100357" rel="nofollow">Nutzungsbedingungen</a>&nbsp;
+                    <a data-spm="0000000uk" href="https://de.banggood.com/help_center/question_category.html?catid=196&amp;artid=2426" dpid="bottom_OurCompany_button_180104|home|1100100363" rel="nofollow">Privatsphäre</a>&nbsp;
+                    <a data-spm="0000000ul" href="https://de.banggood.com/help_center/question_category.html?catid=264&amp;artid=2425" dpid="bottom_specializedAffairs_text_190809|home|19220004120" rel="nofollow">Spezialisierte Angelegenheiten</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+	<div data-spm="0000000um" class="footer-authitem wrap">
+		<div data-spm="0000000un" class="proof cf">
+														<span data-spm="0000000uA" class="authitem foot-logo">
+					<a data-spm="0000000uB" href="https://trustsealinfo.websecurity.norton.com/splash?form_file=fdf/splash.fdf&amp;dn=de.banggood.com&amp;lang=en" target="_blank"></a>
+					<a data-spm="0000000uC" href="https://www.trustpilot.com/review/www.banggood.com" target="_blank" dpid="bottom_resellerRatings_button_190329|home|19104022047"></a>
+				</span>
+					</div>
+	</div>
+</div>
+    </footer>
+	<script>
+		window.spm_page_id = 'bgpc_details_not_found'
+	</script>
+
+    <script src="/cache/static_cache_read/currency_huilv.js"></script>
+<script src="//s.staticbg.com/web/dev/utils/base/jquery-1.11.3.min.js?111"></script>
+<script type="text/javascript">
+
+window.onBguserSet = function (res) { window.__sidInfo = res }
+
+</script>
+<script type="text/javascript">
+window.BGMonitorConfig = {
+	pageRule: {
+		Home: new RegExp(window.location.origin + '/?(\/|ru|es|it|fr|pt|de|vi|pt|ja|ar|ko|tr|nl|th|sv|no|id|da|cs|hi|pl|iw|el)' + '/?(index\.html|\\?|#|$)', 'i'), // 首页
+		Details: /-p-([0-9]*)(-[0-9]*)?|-wp-([a-zA-Z]*)-([0-9]*)|saledetails-(.*)-t-([0-9]*)\.html(\?|$)/i, // 详情页
+		List: /\/(Wholesale|sale|buy|.*-ca-\d+|.*-c-\d+|-s-(.*)).*\.html/i, // 通用列表页
+		SearchList: /\/(buy|search)\/(.*)\.html(\?|$)/i, // 搜索结果页
+		ShoppingCart: /\/(shopping-cart|shopping_cart\.html)(\?|$)/i, // 购物车
+		Checkout: /\/checkout\.html(\?|$)/i, // 结算页
+		Account: /\/(index\.php\?com\=account)/i, // 个人中心
+		PayOrder: /\/(index\.php\?orderIds\=\d+(.*)(t\=payments))/i, // 二次支付
+		OrderList: /\/(index\.php\?com\=account(.*)(t\=ordersList))/i, // 订单列表
+		OrderDetails: /\/index.php\?com=account&t=ordersDetail&ordersId=(.*)($)/i, // 订单详情
+		PaySuccess: /(index\.php\?com\=shopcartnew(.*)(t=checkOutSuccess))/i, // 支付成功
+		Marketing: /\/marketing-(.*)\/tid-(\d+)\.html(\?|$)/i, // 营销专页
+		Promotion: /\/promotion-(.*)\-(\d+)\.html(\?|$)/i, // 营销自定义模板
+		FD: /\/(Flashdeals|flash-deals|Deals_(.*?))\.html(\?|$)/i, // FD页
+		NewArrivals: /\/(new-arrivals(.*?))\.html(\?|$)/i, // 新品
+		Ranking: /\/(ranking(.*?))\.html(\?|$)/i, // 排行榜
+		HelpCenter: /\/help(_|-)center(\?|$)/i, // 帮助中心
+		NewUserZone: /\/(New-User-Zone(.*?))\.html(\?|$)/i, // 新用户中心
+		DetailsReviewList: /-(reviews|images|videos)-p([0-9]*)\.html(\?|$)/i, // 详情页评论列表
+		DetailsReviewDetail: /-reviews-detail-([0-9]*)-([0-9]*)-p([0-9]*)\.html(\?|$)/i, // 详情页评论详情页
+		VipClub: /\/(index\.php\?com\=account(.*)(t\=vipClub))/i, // 会员俱乐部
+		MyCoupons: /com=account&t=myCoupons($)/i, // My Coupons
+		ContactUs: /\/Contact-Us_hi111(\?|$)/i, // 联系我们
+		Preorder: /\/preorder\.html(\?|$)/i, // Preorder预售
+		Brands: /\/brands\.html(\?|$)/i, // 品牌街首页
+		BrandsList: /\/brands-(.*)\.html(\?|$)/i, // 品牌街列表
+		Wishlist: /com=account&t=wishlist($)/i, // Wishlist
+		MyPage: /\/mypage-(.*)\.html(\?|$)/i, // My Page
+	},
+	isOnlineEnv: !/beta|pre|local/.test(window.location.hostname), // 设置推送环境，默认是测试环境
+}
+</script>
+<script src="//s.staticbg.com/web/config/global.min.js?v=202602266666"></script>
+<script src="//s.staticbg.com/web/src/js/common.js?v=2026060320260629"></script>
+<script src="//s.staticbg.com/web/src/js/third.js?v=2026060320260629"></script>
+    <script src="//s.staticbg.com/web/src/js/404_details_not_found.js?v=2026060320260122"></script>
+    
+<!--BEGIN DC Monitor-->
+<!-- BEGIN Criteo -->
+
+<!-- END Criteo -->
+
+
+<script>
+var s=new RegExp(".*(?:^|&|[?]|[/])utm_source=([^&]*).*$").exec(document.location.href),_dc3 = s&&s[1];
+var s=new RegExp(".*(?:^|&|[?]|[/])utm_campaign=([^&]*).*$").exec(document.location.href),_dc4=s&&s[1];
+if(!_dc3)
+    var _dc1=document.cookie.match(new RegExp("(^| )__bgqueue=([^;]*)(;|$)")),_dc2=_dc1&&_dc1[2].split('|'),_dc3=_dc2&&_dc2[1],_dc4=_dc2&&_dc2[3];
+var fb_track='track',fb_jsonNewFB={"content_type":"product","size":[],"color":[],"material":[],"pattern":[],"brand":[],"ecomm_site":"de-pc","content_category":"Consumer Electronics > Photography & Camera Acc > Digital Cameras > Sports Camera","content_ids":["1085695-24DES"],"content_name":"EKEN H9 4K WiFi DV Sport Camera Action Car DVR","value":"80.49","currency":"USD","page_lang":"de-DE","first_source":null,"campaign":null,"medium":null,"eventID":"0427eb227d65ee2119e2374eab11c47348934d11f8bdcea9efbb4e7cf87fe4b1"},fb_event_name='ViewContent';
+    if(fb_jsonNewFB!=undefined)fb_jsonNewFB.first_source=_dc3,fb_jsonNewFB.campaign=_dc4;
+
+
+var admitad_tag_c_code="9ce8886fab",admitad_tag_c_level=0;
+
+
+var google_tag_params = {ecomm_prodid:["1085695-24DEs"],ecomm_totalvalue:[69.99],ecomm_pagetype:"product",ecomm_pcat:"Consumer Electronics > Photography & Camera Acc > Digital Cameras > Sports Camera",ecomm_currency:"EUR",ecomm_name:"EKEN H9 4K WiFi DV Sport Camera Action Car DVR","product_ids":{"id":1085695,"name":"EKEN H9 4K WiFi DV Sport Camera Action Car DVR","category":"",brand:"EKEN","variant":""},ecomm_site:"de-pc",size:[],color:[],material:[],pattern:[],brand:[],item_group_id:["1085695"],ecomm_lang:"de-DE","new_customer":1};
+google_tag_params.first_source=_dc3;
+google_tag_params.campaign=_dc4;
+
+var snapchatData = {"detail":{"price":80.49,"currency":"USD","item_ids":[1085695],"number_items":1,"item_category":"Unterhaltungselektronik > Fotografie & Kamera gem > Digitalkameras > Sportkamera"}};
+
+window.GA4_PAGE_DATA ={"ecomm_pagetype":"product","product_info":{"price":69.99,"value":69.99,"currency":"EUR","items":[{"item_id":"1085695_DEs","item_name":"EKEN H9 4K WiFi DV Sport Camera Action Car DVR","item_category":"Sportkamera","item_brand":"EKEN","price":69.99,"affiliation":"other"}]},"cart_product_info":[],"checkout_data":[]};
+
+
+</script>
+
+
+<!-- cityads start -->
+<script id="xcntmyAsync" type="text/javascript">
+    /*<![CDATA[*/
+        /*]]>*/
+</script>
+<!-- cityads end -->
+<script type="text/javascript" src="/tfdV/J1eg/Qs-/gEj/wsmg/z9D1DGfNwQf6X2/NiohS1Jc/B1MGc/X0yMmo"></script>
+
+</b></body></html>
